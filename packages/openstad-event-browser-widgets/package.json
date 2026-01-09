@@ -9,7 +9,7 @@
     "@babel/core": "^7.14.3",
     "@babel/preset-env": "^7.14.4",
     "@babel/preset-react": "^7.13.13",
-    "@size-limit/preset-small-lib": "^4.11.0",
+    "@size-limit/preset-small-lib": "^12.0.0",
     "@types/date-fns": "^2.6.0",
     "@types/leaflet": "^1.7.2",
     "@types/lodash": "^4.14.170",
